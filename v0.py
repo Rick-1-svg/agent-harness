@@ -32,6 +32,6 @@ if __name__ == "__main__":
     try:
         while True:
             question = input("\nYou> ")
-            print("\nAssistant: ", chat(question))
+            print("\nAssistant> ", chat(question))
     except (EOFError, KeyboardInterrupt) :
         print("\nBye!!!")
